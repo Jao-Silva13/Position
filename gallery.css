@@ -1,0 +1,258 @@
+*{
+    box-sizing: border-box;
+    margin: 0;
+    font-family: "Playfair Display", serif;
+}
+
+
+header li{
+    margin: 20px; 
+    display: inline-block;
+}
+
+a{
+    color: black;
+    text-decoration: none;
+}
+
+.navbar li a:hover, .dropdown:hover .dropbtn {
+    background-color: #ffffff;
+}
+
+.dropdown-content {
+    display: none;
+    position: absolute;
+    background-color: #f9f9f9;
+    min-width: 160px;
+    z-index: 10;
+}
+
+.dropdown-content a {
+    padding: 12px 16px;
+    display: block;
+}
+
+.dropdown-content a:hover {
+    background-color: #ddd;
+}
+
+.dropdown:hover .dropdown-content {
+    display: block;
+}
+
+header ul li a:hover {
+    color: #ad9966; 
+}
+
+#gallery{
+    color: #ad9966;
+}
+
+header{
+    text-align: center;
+}
+
+#logo img{
+    width: 66px;
+    height: 79px;
+}
+
+#sc01{
+    height: 78vh;
+    background-image: url(imagens/header-bg.png);
+    background-repeat: no-repeat;
+    background-size: contain;
+    background-position: center;
+}
+
+.Roftop{
+    text-align: center;
+    padding-top: 280px;
+}
+
+.Roftop h1{
+    color: #fff;
+    font-size: 72px;
+    letter-spacing: 10px;
+}
+
+
+hr{
+    margin: 20px auto;
+    width: 300px;
+    border-top: 1px solid white;
+}
+
+
+.botoes{
+    text-align: center;
+    margin-top: 15px;
+}
+
+#botaoHome,
+#botaogallery,
+.seta{
+    display: inline-block;
+    vertical-align: middle;
+}
+
+#botaoHome,
+#botaogallery{
+    color: white;
+    font-size: 18px;
+    margin: 0 10px;
+    transition: 0.3s;
+}
+
+#botaoHome:hover,
+#botaogallery:hover{
+    color: #ad9966;
+}
+
+.seta{
+    color: white;
+}
+
+
+#sec02{
+     position: relative;
+    height: auto;
+margin-top: 100px;
+margin-bottom: 20px;
+}
+
+#g1{
+    position: relative;
+    z-index: 2px;
+    padding-left: 16% ;
+    margin-top: -100px;
+
+}
+#g2{
+      position: relative;
+       padding-left: 50%;
+        top: -600px;
+
+}
+#g3{
+    position: relative;
+    padding-left:8%;
+    top:-550px;
+}
+#g4{
+    position: relative;
+    padding-left: 50%;
+     top:-1110px;
+
+}
+
+#rodape{
+    background: #0c1b2a;
+    color: #aab3bd;
+    padding: 80px 0;
+    margin-top: 50px;
+}
+
+#rodape .container{
+    width: 90%;
+    margin: auto;
+}
+
+.col{
+    display: inline-block;
+    width: 18%;
+    vertical-align: top;
+    margin: 1%;
+}
+
+.col h2{
+    color: white;
+    font-size: 16px;
+    margin-bottom: 20px;
+}
+
+.col ul{
+    list-style: none;
+    padding: 0;
+}
+
+.col ul li{
+    margin-bottom: 10px;
+}
+
+.col ul li a{
+    color: #aab3bd;
+    font-size: 14px;
+    transition: 0.3s;
+}
+
+.col ul li a:hover{
+    color: #ad9966;
+    padding-left: 5px;
+}
+
+
+.newsletter p{
+    font-size: 14px;
+    margin-bottom: 15px;
+}
+
+.email{
+    position: relative;
+}
+
+.email input{
+    width: 100%;
+    padding: 12px;
+    border: 1px solid #2a3a4a;
+    background: transparent;
+    color: white;
+}
+
+.email button{
+    position: absolute;
+    right: 0;
+    top: 0;
+    height: 100%;
+    width: 50px;
+    background: #ad9966;
+    border: none;
+    color: white;
+}
+
+
+.bottom{
+    margin-top: 50px;
+    border-top: 1px solid #2a3a4a;
+    padding-top: 20px;
+}
+
+.bottom p{
+    display: inline-block;
+    font-size: 14px;
+}
+
+.social{
+    float: right;
+}
+
+.social a{
+    display: inline-block;
+    width: 35px;
+    height: 35px;
+    line-height: 35px;
+    text-align: center;
+    margin-left: 5px;
+    background: #111;
+    color: #ccc;
+    transition: 0.3s;
+}
+
+.social a:hover{
+    background: #ad9966;
+    color: white;
+}
+
+::selection{
+    background-color: #ad9966;
+}
